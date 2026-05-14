@@ -5,7 +5,6 @@
 This project demonstrates how to containerize a Python Flask application using Docker and deploy it on AWS using Amazon ECR and Amazon ECS (Fargate).
 
 It covers the complete DevOps workflow:
-
 Building a Flask application
 Containerizing using Docker
 Pushing image to AWS ECR
